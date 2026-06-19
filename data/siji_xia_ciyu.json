@@ -1,0 +1,871 @@
+{
+  "title": "人教部编版小学语文四年级 · 词语表",
+  "grade": "四年级",
+  "publisher": "人教部编版/统编版",
+  "source": "统编版小学语文四年级下册教材 PDF 书后《词语表》（书内页码 142-144；来源：https://lywgyxx.szftedu.cn/xkjc/yw/202209/U020220910608291791040.pdf）",
+  "volumes": [
+    {
+      "volume": "下册",
+      "units": [
+        {
+          "name": "词语表",
+          "lessons": [
+            {
+              "name": "2 乡下人家",
+              "items": [
+                {
+                  "text": "屋檐",
+                  "pinyin": "wū yán"
+                },
+                {
+                  "text": "构成",
+                  "pinyin": "gòu chéng"
+                },
+                {
+                  "text": "装饰",
+                  "pinyin": "zhuāng shì"
+                },
+                {
+                  "text": "顺序",
+                  "pinyin": "shùn xù"
+                },
+                {
+                  "text": "华丽",
+                  "pinyin": "huá lì"
+                },
+                {
+                  "text": "独特",
+                  "pinyin": "dú tè"
+                },
+                {
+                  "text": "照例",
+                  "pinyin": "zhào lì"
+                },
+                {
+                  "text": "率领",
+                  "pinyin": "shuài lǐng"
+                },
+                {
+                  "text": "踏步",
+                  "pinyin": "tà bù"
+                },
+                {
+                  "text": "倘若",
+                  "pinyin": "tǎng ruò"
+                },
+                {
+                  "text": "和谐",
+                  "pinyin": "hé xié"
+                },
+                {
+                  "text": "催眠曲",
+                  "pinyin": "cuī mián qǔ"
+                },
+                {
+                  "text": "甜蜜",
+                  "pinyin": "tián mì"
+                },
+                {
+                  "text": "梦乡",
+                  "pinyin": "mèng xiāng"
+                }
+              ]
+            },
+            {
+              "name": "3 天窗",
+              "items": [
+                {
+                  "text": "慰藉",
+                  "pinyin": "wèi jiè"
+                },
+                {
+                  "text": "扫荡",
+                  "pinyin": "sǎo dàng"
+                },
+                {
+                  "text": "威力",
+                  "pinyin": "wēi lì"
+                },
+                {
+                  "text": "锐利",
+                  "pinyin": "ruì lì"
+                },
+                {
+                  "text": "河滩",
+                  "pinyin": "hé tān"
+                },
+                {
+                  "text": "帐子",
+                  "pinyin": "zhàng zi"
+                },
+                {
+                  "text": "闪烁",
+                  "pinyin": "shǎn shuò"
+                },
+                {
+                  "text": "奇幻",
+                  "pinyin": "qí huàn"
+                },
+                {
+                  "text": "蝙蝠",
+                  "pinyin": "biān fú"
+                },
+                {
+                  "text": "霸气",
+                  "pinyin": "bà qì"
+                },
+                {
+                  "text": "猫头鹰",
+                  "pinyin": "māo tóu yīng"
+                },
+                {
+                  "text": "复杂",
+                  "pinyin": "fù zá"
+                }
+              ]
+            },
+            {
+              "name": "5 琥珀",
+              "items": [
+                {
+                  "text": "怒吼",
+                  "pinyin": "nù hǒu"
+                },
+                {
+                  "text": "松脂",
+                  "pinyin": "sōng zhī"
+                },
+                {
+                  "text": "拂拭",
+                  "pinyin": "fú shì"
+                },
+                {
+                  "text": "灰尘",
+                  "pinyin": "huī chén"
+                },
+                {
+                  "text": "美餐",
+                  "pinyin": "měi cān"
+                },
+                {
+                  "text": "晌午",
+                  "pinyin": "shǎng wǔ"
+                },
+                {
+                  "text": "热辣辣",
+                  "pinyin": "rè là là"
+                },
+                {
+                  "text": "淹没",
+                  "pinyin": "yān mò"
+                },
+                {
+                  "text": "挣扎",
+                  "pinyin": "zhēng zhá"
+                },
+                {
+                  "text": "成千上万",
+                  "pinyin": "chéng qiān shàng wàn"
+                },
+                {
+                  "text": "冲刷",
+                  "pinyin": "chōng shuā"
+                },
+                {
+                  "text": "断绝",
+                  "pinyin": "duàn jué"
+                },
+                {
+                  "text": "推测",
+                  "pinyin": "tuī cè"
+                },
+                {
+                  "text": "详细",
+                  "pinyin": "xiáng xì"
+                },
+                {
+                  "text": "情形",
+                  "pinyin": "qíng xíng"
+                }
+              ]
+            },
+            {
+              "name": "6 飞向蓝天的恐龙",
+              "items": [
+                {
+                  "text": "恐龙",
+                  "pinyin": "kǒng lóng"
+                },
+                {
+                  "text": "笨重",
+                  "pinyin": "bèn zhòng"
+                },
+                {
+                  "text": "迟钝",
+                  "pinyin": "chí dùn"
+                },
+                {
+                  "text": "鸽子",
+                  "pinyin": "gē zi"
+                },
+                {
+                  "text": "凌空",
+                  "pinyin": "líng kōng"
+                },
+                {
+                  "text": "根据",
+                  "pinyin": "gēn jù"
+                },
+                {
+                  "text": "末期",
+                  "pinyin": "mò qī"
+                },
+                {
+                  "text": "描绘",
+                  "pinyin": "miáo huì"
+                },
+                {
+                  "text": "隧道",
+                  "pinyin": "suì dào"
+                },
+                {
+                  "text": "形态",
+                  "pinyin": "xíng tài"
+                },
+                {
+                  "text": "膨大",
+                  "pinyin": "péng dà"
+                },
+                {
+                  "text": "前肢",
+                  "pinyin": "qián zhī"
+                },
+                {
+                  "text": "具备",
+                  "pinyin": "jù bèi"
+                },
+                {
+                  "text": "开辟",
+                  "pinyin": "kāi pì"
+                },
+                {
+                  "text": "脱离",
+                  "pinyin": "tuō lí"
+                }
+              ]
+            },
+            {
+              "name": "7 纳米技术就在我们身边",
+              "items": [
+                {
+                  "text": "纳米",
+                  "pinyin": "nà mǐ"
+                },
+                {
+                  "text": "无能为力",
+                  "pinyin": "wú néng wéi lì"
+                },
+                {
+                  "text": "拥有",
+                  "pinyin": "yōng yǒu"
+                },
+                {
+                  "text": "冰箱",
+                  "pinyin": "bīng xiāng"
+                },
+                {
+                  "text": "功能",
+                  "pinyin": "gōng néng"
+                },
+                {
+                  "text": "蔬菜",
+                  "pinyin": "shū cài"
+                },
+                {
+                  "text": "材料",
+                  "pinyin": "cái liào"
+                },
+                {
+                  "text": "钢铁",
+                  "pinyin": "gāng tiě"
+                },
+                {
+                  "text": "隐形",
+                  "pinyin": "yǐn xíng"
+                },
+                {
+                  "text": "健康",
+                  "pinyin": "jiàn kāng"
+                },
+                {
+                  "text": "细胞",
+                  "pinyin": "xì bāo"
+                },
+                {
+                  "text": "疾病",
+                  "pinyin": "jí bìng"
+                },
+                {
+                  "text": "预防",
+                  "pinyin": "yù fáng"
+                },
+                {
+                  "text": "病灶",
+                  "pinyin": "bìng zào"
+                },
+                {
+                  "text": "需要",
+                  "pinyin": "xū yào"
+                },
+                {
+                  "text": "深刻",
+                  "pinyin": "shēn kè"
+                }
+              ]
+            },
+            {
+              "name": "9 短诗三首",
+              "items": [
+                {
+                  "text": "繁星",
+                  "pinyin": "fán xīng"
+                },
+                {
+                  "text": "藤萝",
+                  "pinyin": "téng luó"
+                },
+                {
+                  "text": "波涛",
+                  "pinyin": "bō tāo"
+                }
+              ]
+            },
+            {
+              "name": "10 绿",
+              "items": [
+                {
+                  "text": "墨绿",
+                  "pinyin": "mò lǜ"
+                },
+                {
+                  "text": "嫩绿",
+                  "pinyin": "nèn lǜ"
+                },
+                {
+                  "text": "集中",
+                  "pinyin": "jí zhōng"
+                },
+                {
+                  "text": "交叉",
+                  "pinyin": "jiāo chā"
+                },
+                {
+                  "text": "教练",
+                  "pinyin": "jiào liàn"
+                },
+                {
+                  "text": "指挥",
+                  "pinyin": "zhǐ huī"
+                },
+                {
+                  "text": "整齐",
+                  "pinyin": "zhěng qí"
+                },
+                {
+                  "text": "节拍",
+                  "pinyin": "jié pāi"
+                }
+              ]
+            },
+            {
+              "name": "11 白桦",
+              "items": [
+                {
+                  "text": "白桦",
+                  "pinyin": "bái huà"
+                },
+                {
+                  "text": "毛茸茸",
+                  "pinyin": "máo róng róng"
+                },
+                {
+                  "text": "潇洒",
+                  "pinyin": "xiāo sǎ"
+                },
+                {
+                  "text": "朦胧",
+                  "pinyin": "méng lóng"
+                },
+                {
+                  "text": "寂静",
+                  "pinyin": "jì jìng"
+                },
+                {
+                  "text": "朝霞",
+                  "pinyin": "zhāo xiá"
+                }
+              ]
+            },
+            {
+              "name": "13 猫",
+              "items": [
+                {
+                  "text": "呼唤",
+                  "pinyin": "hū huàn"
+                },
+                {
+                  "text": "响动",
+                  "pinyin": "xiǎng dòng"
+                },
+                {
+                  "text": "尽职",
+                  "pinyin": "jìn zhí"
+                },
+                {
+                  "text": "屏息",
+                  "pinyin": "bǐng xī"
+                },
+                {
+                  "text": "稿纸",
+                  "pinyin": "gǎo zhǐ"
+                },
+                {
+                  "text": "梅花",
+                  "pinyin": "méi huā"
+                },
+                {
+                  "text": "解闷",
+                  "pinyin": "jiě mèn"
+                },
+                {
+                  "text": "勇猛",
+                  "pinyin": "yǒng měng"
+                },
+                {
+                  "text": "满月",
+                  "pinyin": "mǎn yuè"
+                },
+                {
+                  "text": "淘气",
+                  "pinyin": "táo qì"
+                }
+              ]
+            },
+            {
+              "name": "14 母鸡",
+              "items": [
+                {
+                  "text": "讨厌",
+                  "pinyin": "tǎo yàn"
+                },
+                {
+                  "text": "理由",
+                  "pinyin": "lǐ yóu"
+                },
+                {
+                  "text": "心事",
+                  "pinyin": "xīn shì"
+                },
+                {
+                  "text": "反抗",
+                  "pinyin": "fǎn kàng"
+                },
+                {
+                  "text": "忠厚",
+                  "pinyin": "zhōng hòu"
+                },
+                {
+                  "text": "毒手",
+                  "pinyin": "dú shǒu"
+                },
+                {
+                  "text": "成绩",
+                  "pinyin": "chéng jì"
+                },
+                {
+                  "text": "警戒",
+                  "pinyin": "jǐng jiè"
+                },
+                {
+                  "text": "预备",
+                  "pinyin": "yù bèi"
+                },
+                {
+                  "text": "汤圆",
+                  "pinyin": "tāng yuán"
+                }
+              ]
+            },
+            {
+              "name": "15 白鹅",
+              "items": [
+                {
+                  "text": "即将",
+                  "pinyin": "jí jiāng"
+                },
+                {
+                  "text": "姿态",
+                  "pinyin": "zī tài"
+                },
+                {
+                  "text": "高傲",
+                  "pinyin": "gāo ào"
+                },
+                {
+                  "text": "狂吠",
+                  "pinyin": "kuáng fèi"
+                },
+                {
+                  "text": "局促",
+                  "pinyin": "jú cù"
+                },
+                {
+                  "text": "京剧",
+                  "pinyin": "jīng jù"
+                },
+                {
+                  "text": "一丝不苟",
+                  "pinyin": "yī sī bù gǒu"
+                },
+                {
+                  "text": "譬如",
+                  "pinyin": "pì rú"
+                },
+                {
+                  "text": "侍候",
+                  "pinyin": "shì hou"
+                },
+                {
+                  "text": "饭馆",
+                  "pinyin": "fàn guǎn"
+                },
+                {
+                  "text": "附近",
+                  "pinyin": "fù jìn"
+                },
+                {
+                  "text": "脾气",
+                  "pinyin": "pí qì"
+                },
+                {
+                  "text": "敏捷",
+                  "pinyin": "mǐn jié"
+                },
+                {
+                  "text": "空空如也",
+                  "pinyin": "kōng kōng rú yě"
+                },
+                {
+                  "text": "昂首",
+                  "pinyin": "áng shǒu"
+                },
+                {
+                  "text": "供养",
+                  "pinyin": "gōng yǎng"
+                }
+              ]
+            },
+            {
+              "name": "16 海上日出",
+              "items": [
+                {
+                  "text": "清静",
+                  "pinyin": "qīng jìng"
+                },
+                {
+                  "text": "扩大",
+                  "pinyin": "kuò dà"
+                },
+                {
+                  "text": "范围",
+                  "pinyin": "fàn wéi"
+                },
+                {
+                  "text": "努力",
+                  "pinyin": "nǔ lì"
+                },
+                {
+                  "text": "刹那",
+                  "pinyin": "chà nà"
+                },
+                {
+                  "text": "夺目",
+                  "pinyin": "duó mù"
+                },
+                {
+                  "text": "分辨",
+                  "pinyin": "fēn biàn"
+                },
+                {
+                  "text": "灿烂",
+                  "pinyin": "càn làn"
+                },
+                {
+                  "text": "不仅",
+                  "pinyin": "bù jǐn"
+                }
+              ]
+            },
+            {
+              "name": "17 记金华的双龙洞",
+              "items": [
+                {
+                  "text": "杜鹃",
+                  "pinyin": "dù juān"
+                },
+                {
+                  "text": "气势",
+                  "pinyin": "qì shì"
+                },
+                {
+                  "text": "聚集",
+                  "pinyin": "jù jí"
+                },
+                {
+                  "text": "拥挤",
+                  "pinyin": "yōng jǐ"
+                },
+                {
+                  "text": "心情",
+                  "pinyin": "xīn qíng"
+                },
+                {
+                  "text": "脚跟",
+                  "pinyin": "jiǎo gēn"
+                },
+                {
+                  "text": "移动",
+                  "pinyin": "yí dòng"
+                },
+                {
+                  "text": "昏暗",
+                  "pinyin": "hūn àn"
+                },
+                {
+                  "text": "挤压",
+                  "pinyin": "jǐ yā"
+                },
+                {
+                  "text": "额角",
+                  "pinyin": "é jiǎo"
+                },
+                {
+                  "text": "登陆",
+                  "pinyin": "dēng lù"
+                },
+                {
+                  "text": "宽广",
+                  "pinyin": "kuān guǎng"
+                },
+                {
+                  "text": "石钟乳",
+                  "pinyin": "shí zhōng rǔ"
+                },
+                {
+                  "text": "石笋",
+                  "pinyin": "shí sǔn"
+                },
+                {
+                  "text": "观赏",
+                  "pinyin": "guān shǎng"
+                }
+              ]
+            },
+            {
+              "name": "19 小英雄雨来（节选）",
+              "items": [
+                {
+                  "text": "芦花",
+                  "pinyin": "lú huā"
+                },
+                {
+                  "text": "发愣",
+                  "pinyin": "fā lèng"
+                },
+                {
+                  "text": "铅笔",
+                  "pinyin": "qiān bǐ"
+                },
+                {
+                  "text": "枪栓",
+                  "pinyin": "qiāng shuān"
+                },
+                {
+                  "text": "胳膊",
+                  "pinyin": "gē bo"
+                },
+                {
+                  "text": "劫难",
+                  "pinyin": "jié nàn"
+                },
+                {
+                  "text": "鬼脸",
+                  "pinyin": "guǐ liǎn"
+                },
+                {
+                  "text": "戒指",
+                  "pinyin": "jiè zhǐ"
+                },
+                {
+                  "text": "绸子",
+                  "pinyin": "chóu zi"
+                },
+                {
+                  "text": "敌人",
+                  "pinyin": "dí rén"
+                },
+                {
+                  "text": "尸首",
+                  "pinyin": "shī shǒu"
+                },
+                {
+                  "text": "防备",
+                  "pinyin": "fáng bèi"
+                },
+                {
+                  "text": "慌忙",
+                  "pinyin": "huāng máng"
+                }
+              ]
+            },
+            {
+              "name": "23 “诺曼底号”遇难记",
+              "items": [
+                {
+                  "text": "行驶",
+                  "pinyin": "xíng shǐ"
+                },
+                {
+                  "text": "凌晨",
+                  "pinyin": "líng chén"
+                },
+                {
+                  "text": "窟窿",
+                  "pinyin": "kū long"
+                },
+                {
+                  "text": "混乱",
+                  "pinyin": "hùn luàn"
+                },
+                {
+                  "text": "维持",
+                  "pinyin": "wéi chí"
+                },
+                {
+                  "text": "秩序",
+                  "pinyin": "zhì xù"
+                },
+                {
+                  "text": "岗位",
+                  "pinyin": "gǎng wèi"
+                },
+                {
+                  "text": "主宰",
+                  "pinyin": "zhǔ zǎi"
+                },
+                {
+                  "text": "调遣",
+                  "pinyin": "diào qiǎn"
+                },
+                {
+                  "text": "践行",
+                  "pinyin": "jiàn xíng"
+                }
+              ]
+            },
+            {
+              "name": "26 宝葫芦的秘密（节选）",
+              "items": [
+                {
+                  "text": "介绍",
+                  "pinyin": "jiè shào"
+                },
+                {
+                  "text": "声明",
+                  "pinyin": "shēng míng"
+                },
+                {
+                  "text": "妖怪",
+                  "pinyin": "yāo guài"
+                },
+                {
+                  "text": "规矩",
+                  "pinyin": "guī ju"
+                },
+                {
+                  "text": "劈面",
+                  "pinyin": "pī miàn"
+                },
+                {
+                  "text": "幸福",
+                  "pinyin": "xìng fú"
+                },
+                {
+                  "text": "向日葵",
+                  "pinyin": "xiàng rì kuí"
+                }
+              ]
+            },
+            {
+              "name": "27 巨人的花园",
+              "items": [
+                {
+                  "text": "柔嫩",
+                  "pinyin": "róu nèn"
+                },
+                {
+                  "text": "丰硕",
+                  "pinyin": "fēng shuò"
+                },
+                {
+                  "text": "允许",
+                  "pinyin": "yǔn xǔ"
+                },
+                {
+                  "text": "禁止",
+                  "pinyin": "jìn zhǐ"
+                },
+                {
+                  "text": "踪迹",
+                  "pinyin": "zōng jì"
+                },
+                {
+                  "text": "呼啸",
+                  "pinyin": "hū xiào"
+                },
+                {
+                  "text": "始终",
+                  "pinyin": "shǐ zhōng"
+                },
+                {
+                  "text": "吼叫",
+                  "pinyin": "hǒu jiào"
+                },
+                {
+                  "text": "自私",
+                  "pinyin": "zì sī"
+                },
+                {
+                  "text": "举动",
+                  "pinyin": "jǔ dòng"
+                },
+                {
+                  "text": "脸颊",
+                  "pinyin": "liǎn jiá"
+                },
+                {
+                  "text": "凶狠",
+                  "pinyin": "xiōng hěn"
+                },
+                {
+                  "text": "拆除",
+                  "pinyin": "chāi chú"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

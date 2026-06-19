@@ -1,0 +1,39 @@
+{
+  "title": "字词读音练习卷样例",
+  "grade": "一年级",
+  "publisher": "样例数据",
+  "source": "演示数据，不对应具体教材",
+  "volumes": [
+    {
+      "volume": "下册",
+      "units": [
+        {
+          "name": "第一单元",
+          "lessons": [
+            {
+              "name": "1 春夏秋冬",
+              "items": [
+                {
+                  "text": "春风",
+                  "pinyin": "chūn fēng"
+                },
+                {
+                  "text": "冬雪",
+                  "pinyin": "dōng xuě"
+                },
+                {
+                  "text": "花",
+                  "pinyin": "huā"
+                },
+                {
+                  "text": "飞鸟",
+                  "pinyin": "fēi niǎo"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

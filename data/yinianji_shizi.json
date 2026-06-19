@@ -1,0 +1,998 @@
+{
+  "title": "人教部编版小学语文一年级 · 识字表",
+  "grade": "一年级",
+  "publisher": "人教部编版",
+  "volumes": [
+    {
+      "volume": "上册",
+      "units": [
+        {
+          "name": "识字单元",
+          "lessons": [
+            {
+              "name": "识字1 天地人",
+              "chars": [
+                {"char": "天", "pinyin": "tiān"},
+                {"char": "地", "pinyin": "dì"},
+                {"char": "人", "pinyin": "rén"},
+                {"char": "你", "pinyin": "nǐ"},
+                {"char": "我", "pinyin": "wǒ"},
+                {"char": "他", "pinyin": "tā"}
+              ]
+            },
+            {
+              "name": "识字2 金木水火土",
+              "chars": [
+                {"char": "一", "pinyin": "yī"},
+                {"char": "二", "pinyin": "èr"},
+                {"char": "三", "pinyin": "sān"},
+                {"char": "四", "pinyin": "sì"},
+                {"char": "五", "pinyin": "wǔ"},
+                {"char": "上", "pinyin": "shàng"},
+                {"char": "下", "pinyin": "xià"}
+              ]
+            },
+            {
+              "name": "识字3 口耳目",
+              "chars": [
+                {"char": "口", "pinyin": "kǒu"},
+                {"char": "耳", "pinyin": "ěr"},
+                {"char": "目", "pinyin": "mù"},
+                {"char": "手", "pinyin": "shǒu"},
+                {"char": "足", "pinyin": "zú"},
+                {"char": "站", "pinyin": "zhàn"},
+                {"char": "坐", "pinyin": "zuò"}
+              ]
+            },
+            {
+              "name": "识字4 日月水火",
+              "chars": [
+                {"char": "日", "pinyin": "rì"},
+                {"char": "月", "pinyin": "yuè"},
+                {"char": "水", "pinyin": "shuǐ"},
+                {"char": "火", "pinyin": "huǒ"},
+                {"char": "山", "pinyin": "shān"},
+                {"char": "石", "pinyin": "shí"},
+                {"char": "田", "pinyin": "tián"},
+                {"char": "禾", "pinyin": "hé"}
+              ]
+            },
+            {
+              "name": "识字5 对韵歌",
+              "chars": [
+                {"char": "对", "pinyin": "duì"},
+                {"char": "云", "pinyin": "yún"},
+                {"char": "雨", "pinyin": "yǔ"},
+                {"char": "风", "pinyin": "fēng"},
+                {"char": "花", "pinyin": "huā"},
+                {"char": "鸟", "pinyin": "niǎo"},
+                {"char": "虫", "pinyin": "chóng"}
+              ]
+            },
+            {
+              "name": "语文园地一",
+              "chars": [
+                {"char": "六", "pinyin": "liù"},
+                {"char": "七", "pinyin": "qī"},
+                {"char": "八", "pinyin": "bā"},
+                {"char": "九", "pinyin": "jiǔ"},
+                {"char": "十", "pinyin": "shí"}
+              ]
+            },
+            {
+              "name": "汉语拼音 3-8",
+              "chars": [
+                {"char": "爸", "pinyin": "bà"},
+                {"char": "妈", "pinyin": "mā"},
+                {"char": "马", "pinyin": "mǎ"},
+                {"char": "土", "pinyin": "tǔ"},
+                {"char": "不", "pinyin": "bù"},
+                {"char": "画", "pinyin": "huà"},
+                {"char": "打", "pinyin": "dǎ"},
+                {"char": "棋", "pinyin": "qí"},
+                {"char": "鸡", "pinyin": "jī"},
+                {"char": "字", "pinyin": "zì"},
+                {"char": "词", "pinyin": "cí"},
+                {"char": "语", "pinyin": "yǔ"},
+                {"char": "句", "pinyin": "jù"},
+                {"char": "子", "pinyin": "zǐ"},
+                {"char": "桌", "pinyin": "zhuō"},
+                {"char": "纸", "pinyin": "zhǐ"}
+              ]
+            },
+            {
+              "name": "语文园地二",
+              "chars": [
+                {"char": "文", "pinyin": "wén"},
+                {"char": "数", "pinyin": "shǔ"},
+                {"char": "学", "pinyin": "xué"},
+                {"char": "音", "pinyin": "yīn"},
+                {"char": "乐", "pinyin": "yuè"}
+              ]
+            },
+            {
+              "name": "9 明天要远足",
+              "chars": [
+                {"char": "妹", "pinyin": "mèi"},
+                {"char": "奶", "pinyin": "nǎi"}
+              ]
+            },
+            {
+              "name": "10 大还是小",
+              "chars": [
+                {"char": "小", "pinyin": "xiǎo"},
+                {"char": "桥", "pinyin": "qiáo"},
+                {"char": "台", "pinyin": "tái"}
+              ]
+            },
+            {
+              "name": "11 项链",
+              "chars": [
+                {"char": "雪", "pinyin": "xuě"},
+                {"char": "儿", "pinyin": "ér"}
+              ]
+            },
+            {
+              "name": "12 雪地里的小画家",
+              "chars": [
+                {"char": "草", "pinyin": "cǎo"},
+                {"char": "家", "pinyin": "jiā"},
+                {"char": "是", "pinyin": "shì"}
+              ]
+            },
+            {
+              "name": "13 乌鸦喝水",
+              "chars": [
+                {"char": "车", "pinyin": "chē"},
+                {"char": "羊", "pinyin": "yáng"},
+                {"char": "走", "pinyin": "zǒu"},
+                {"char": "也", "pinyin": "yě"}
+              ]
+            }
+          ]
+        },
+        {
+          "name": "第一单元 课文",
+          "lessons": [
+            {
+              "name": "1 秋天",
+              "chars": [
+                {"char": "秋", "pinyin": "qiū"},
+                {"char": "气", "pinyin": "qì"},
+                {"char": "了", "pinyin": "le"},
+                {"char": "树", "pinyin": "shù"},
+                {"char": "叶", "pinyin": "yè"},
+                {"char": "片", "pinyin": "piàn"},
+                {"char": "大", "pinyin": "dà"},
+                {"char": "飞", "pinyin": "fēi"},
+                {"char": "会", "pinyin": "huì"},
+                {"char": "个", "pinyin": "gè"}
+              ]
+            },
+            {
+              "name": "2 小小的船",
+              "chars": [
+                {"char": "的", "pinyin": "de"},
+                {"char": "船", "pinyin": "chuán"},
+                {"char": "两", "pinyin": "liǎng"},
+                {"char": "头", "pinyin": "tóu"},
+                {"char": "在", "pinyin": "zài"},
+                {"char": "里", "pinyin": "lǐ"},
+                {"char": "看", "pinyin": "kàn"},
+                {"char": "见", "pinyin": "jiàn"},
+                {"char": "闪", "pinyin": "shǎn"},
+                {"char": "星", "pinyin": "xīng"}
+              ]
+            },
+            {
+              "name": "3 江南",
+              "chars": [
+                {"char": "江", "pinyin": "jiāng"},
+                {"char": "南", "pinyin": "nán"},
+                {"char": "可", "pinyin": "kě"},
+                {"char": "采", "pinyin": "cǎi"},
+                {"char": "莲", "pinyin": "lián"},
+                {"char": "鱼", "pinyin": "yú"},
+                {"char": "东", "pinyin": "dōng"},
+                {"char": "西", "pinyin": "xī"},
+                {"char": "北", "pinyin": "běi"}
+              ]
+            },
+            {
+              "name": "4 四季",
+              "chars": [
+                {"char": "尖", "pinyin": "jiān"},
+                {"char": "说", "pinyin": "shuō"},
+                {"char": "春", "pinyin": "chūn"},
+                {"char": "青", "pinyin": "qīng"},
+                {"char": "蛙", "pinyin": "wā"},
+                {"char": "夏", "pinyin": "xià"},
+                {"char": "弯", "pinyin": "wān"},
+                {"char": "地", "pinyin": "dì"},
+                {"char": "就", "pinyin": "jiù"},
+                {"char": "冬", "pinyin": "dōng"}
+              ]
+            },
+            {
+              "name": "语文园地四",
+              "chars": [
+                {"char": "男", "pinyin": "nán"},
+                {"char": "女", "pinyin": "nǚ"},
+                {"char": "开", "pinyin": "kāi"},
+                {"char": "关", "pinyin": "guān"},
+                {"char": "正", "pinyin": "zhèng"},
+                {"char": "反", "pinyin": "fǎn"}
+              ]
+            }
+          ]
+        },
+        {
+          "name": "识字单元二",
+          "lessons": [
+            {
+              "name": "识字6 画",
+              "chars": [
+                {"char": "远", "pinyin": "yuǎn"},
+                {"char": "有", "pinyin": "yǒu"},
+                {"char": "色", "pinyin": "sè"},
+                {"char": "近", "pinyin": "jìn"},
+                {"char": "听", "pinyin": "tīng"},
+                {"char": "无", "pinyin": "wú"},
+                {"char": "声", "pinyin": "shēng"},
+                {"char": "去", "pinyin": "qù"},
+                {"char": "还", "pinyin": "hái"},
+                {"char": "来", "pinyin": "lái"}
+              ]
+            },
+            {
+              "name": "识字7 大小多少",
+              "chars": [
+                {"char": "多", "pinyin": "duō"},
+                {"char": "少", "pinyin": "shǎo"},
+                {"char": "黄", "pinyin": "huáng"},
+                {"char": "牛", "pinyin": "niú"},
+                {"char": "只", "pinyin": "zhī"},
+                {"char": "猫", "pinyin": "māo"},
+                {"char": "边", "pinyin": "biān"},
+                {"char": "鸭", "pinyin": "yā"},
+                {"char": "苹", "pinyin": "píng"},
+                {"char": "果", "pinyin": "guǒ"},
+                {"char": "杏", "pinyin": "xìng"},
+                {"char": "桃", "pinyin": "táo"}
+              ]
+            },
+            {
+              "name": "识字8 小书包",
+              "chars": [
+                {"char": "书", "pinyin": "shū"},
+                {"char": "包", "pinyin": "bāo"},
+                {"char": "尺", "pinyin": "chǐ"},
+                {"char": "作", "pinyin": "zuò"},
+                {"char": "业", "pinyin": "yè"},
+                {"char": "本", "pinyin": "běn"},
+                {"char": "笔", "pinyin": "bǐ"},
+                {"char": "刀", "pinyin": "dāo"},
+                {"char": "课", "pinyin": "kè"},
+                {"char": "早", "pinyin": "zǎo"},
+                {"char": "校", "pinyin": "xiào"}
+              ]
+            },
+            {
+              "name": "识字9 日月明",
+              "chars": [
+                {"char": "明", "pinyin": "míng"},
+                {"char": "力", "pinyin": "lì"},
+                {"char": "尘", "pinyin": "chén"},
+                {"char": "从", "pinyin": "cóng"},
+                {"char": "众", "pinyin": "zhòng"},
+                {"char": "双", "pinyin": "shuāng"},
+                {"char": "木", "pinyin": "mù"},
+                {"char": "林", "pinyin": "lín"},
+                {"char": "森", "pinyin": "sēn"},
+                {"char": "条", "pinyin": "tiáo"},
+                {"char": "心", "pinyin": "xīn"}
+              ]
+            },
+            {
+              "name": "识字10 升国旗",
+              "chars": [
+                {"char": "升", "pinyin": "shēng"},
+                {"char": "国", "pinyin": "guó"},
+                {"char": "旗", "pinyin": "qí"},
+                {"char": "中", "pinyin": "zhōng"},
+                {"char": "红", "pinyin": "hóng"},
+                {"char": "歌", "pinyin": "gē"},
+                {"char": "起", "pinyin": "qǐ"},
+                {"char": "么", "pinyin": "me"},
+                {"char": "美", "pinyin": "měi"},
+                {"char": "丽", "pinyin": "lì"},
+                {"char": "立", "pinyin": "lì"}
+              ]
+            },
+            {
+              "name": "语文园地五",
+              "chars": [
+                {"char": "午", "pinyin": "wǔ"},
+                {"char": "晚", "pinyin": "wǎn"},
+                {"char": "昨", "pinyin": "zuó"},
+                {"char": "今", "pinyin": "jīn"},
+                {"char": "年", "pinyin": "nián"}
+              ]
+            }
+          ]
+        },
+        {
+          "name": "第二/三单元 课文",
+          "lessons": [
+            {
+              "name": "5 影子",
+              "chars": [
+                {"char": "影", "pinyin": "yǐng"},
+                {"char": "前", "pinyin": "qián"},
+                {"char": "后", "pinyin": "hòu"},
+                {"char": "黑", "pinyin": "hēi"},
+                {"char": "狗", "pinyin": "gǒu"},
+                {"char": "左", "pinyin": "zuǒ"},
+                {"char": "右", "pinyin": "yòu"},
+                {"char": "它", "pinyin": "tā"},
+                {"char": "好", "pinyin": "hǎo"},
+                {"char": "朋", "pinyin": "péng"},
+                {"char": "友", "pinyin": "yǒu"}
+              ]
+            },
+            {
+              "name": "6 比尾巴",
+              "chars": [
+                {"char": "比", "pinyin": "bǐ"},
+                {"char": "尾", "pinyin": "wěi"},
+                {"char": "巴", "pinyin": "bā"},
+                {"char": "谁", "pinyin": "shuí"},
+                {"char": "长", "pinyin": "cháng"},
+                {"char": "短", "pinyin": "duǎn"},
+                {"char": "把", "pinyin": "bǎ"},
+                {"char": "伞", "pinyin": "sǎn"},
+                {"char": "兔", "pinyin": "tù"},
+                {"char": "最", "pinyin": "zuì"},
+                {"char": "公", "pinyin": "gōng"}
+              ]
+            },
+            {
+              "name": "7 青蛙写诗",
+              "chars": [
+                {"char": "写", "pinyin": "xiě"},
+                {"char": "诗", "pinyin": "shī"},
+                {"char": "点", "pinyin": "diǎn"},
+                {"char": "要", "pinyin": "yào"},
+                {"char": "过", "pinyin": "guò"},
+                {"char": "给", "pinyin": "gěi"},
+                {"char": "当", "pinyin": "dāng"},
+                {"char": "串", "pinyin": "chuàn"},
+                {"char": "们", "pinyin": "men"},
+                {"char": "以", "pinyin": "yǐ"},
+                {"char": "成", "pinyin": "chéng"}
+              ]
+            },
+            {
+              "name": "8 雨点儿",
+              "chars": [
+                {"char": "数", "pinyin": "shǔ"},
+                {"char": "彩", "pinyin": "cǎi"},
+                {"char": "半", "pinyin": "bàn"},
+                {"char": "空", "pinyin": "kōng"},
+                {"char": "问", "pinyin": "wèn"},
+                {"char": "到", "pinyin": "dào"},
+                {"char": "方", "pinyin": "fāng"},
+                {"char": "没", "pinyin": "méi"},
+                {"char": "更", "pinyin": "gèng"},
+                {"char": "绿", "pinyin": "lǜ"},
+                {"char": "出", "pinyin": "chū"},
+                {"char": "长", "pinyin": "zhǎng"}
+              ]
+            },
+            {
+              "name": "9 明天要远足",
+              "chars": [
+                {"char": "睡", "pinyin": "shuì"},
+                {"char": "那", "pinyin": "nà"},
+                {"char": "海", "pinyin": "hǎi"},
+                {"char": "真", "pinyin": "zhēn"},
+                {"char": "老", "pinyin": "lǎo"},
+                {"char": "师", "pinyin": "shī"},
+                {"char": "吗", "pinyin": "ma"},
+                {"char": "同", "pinyin": "tóng"},
+                {"char": "什", "pinyin": "shén"},
+                {"char": "么", "pinyin": "me"},
+                {"char": "才", "pinyin": "cái"},
+                {"char": "亮", "pinyin": "liàng"}
+              ]
+            },
+            {
+              "name": "10 大还是小",
+              "chars": [
+                {"char": "时", "pinyin": "shí"},
+                {"char": "候", "pinyin": "hòu"},
+                {"char": "觉", "pinyin": "jué"},
+                {"char": "得", "pinyin": "de"},
+                {"char": "自", "pinyin": "zì"},
+                {"char": "己", "pinyin": "jǐ"},
+                {"char": "很", "pinyin": "hěn"},
+                {"char": "穿", "pinyin": "chuān"},
+                {"char": "衣", "pinyin": "yī"},
+                {"char": "服", "pinyin": "fú"},
+                {"char": "快", "pinyin": "kuài"}
+              ]
+            },
+            {
+              "name": "11 项链",
+              "chars": [
+                {"char": "蓝", "pinyin": "lán"},
+                {"char": "又", "pinyin": "yòu"},
+                {"char": "笑", "pinyin": "xiào"},
+                {"char": "着", "pinyin": "zhe"},
+                {"char": "向", "pinyin": "xiàng"},
+                {"char": "和", "pinyin": "hé"},
+                {"char": "贝", "pinyin": "bèi"},
+                {"char": "娃", "pinyin": "wá"},
+                {"char": "挂", "pinyin": "guà"},
+                {"char": "活", "pinyin": "huó"},
+                {"char": "金", "pinyin": "jīn"}
+              ]
+            },
+            {
+              "name": "语文园地七",
+              "chars": [
+                {"char": "哥", "pinyin": "gē"},
+                {"char": "姐", "pinyin": "jiě"},
+                {"char": "弟", "pinyin": "dì"},
+                {"char": "叔", "pinyin": "shū"},
+                {"char": "爷", "pinyin": "yé"}
+              ]
+            }
+          ]
+        },
+        {
+          "name": "第四/五单元 课文",
+          "lessons": [
+            {
+              "name": "12 雪地里的小画家",
+              "chars": [
+                {"char": "群", "pinyin": "qún"},
+                {"char": "竹", "pinyin": "zhú"},
+                {"char": "牙", "pinyin": "yá"},
+                {"char": "用", "pinyin": "yòng"},
+                {"char": "几", "pinyin": "jǐ"},
+                {"char": "步", "pinyin": "bù"},
+                {"char": "为", "pinyin": "wèi"},
+                {"char": "参", "pinyin": "cān"},
+                {"char": "加", "pinyin": "jiā"},
+                {"char": "洞", "pinyin": "dòng"},
+                {"char": "着", "pinyin": "zháo"}
+              ]
+            },
+            {
+              "name": "13 乌鸦喝水",
+              "chars": [
+                {"char": "乌", "pinyin": "wū"},
+                {"char": "鸦", "pinyin": "yā"},
+                {"char": "处", "pinyin": "chù"},
+                {"char": "找", "pinyin": "zhǎo"},
+                {"char": "办", "pinyin": "bàn"},
+                {"char": "旁", "pinyin": "páng"},
+                {"char": "许", "pinyin": "xǔ"},
+                {"char": "法", "pinyin": "fǎ"},
+                {"char": "放", "pinyin": "fàng"},
+                {"char": "进", "pinyin": "jìn"},
+                {"char": "高", "pinyin": "gāo"}
+              ]
+            },
+            {
+              "name": "14 小蜗牛",
+              "chars": [
+                {"char": "住", "pinyin": "zhù"},
+                {"char": "孩", "pinyin": "hái"},
+                {"char": "玩", "pinyin": "wán"},
+                {"char": "吧", "pinyin": "ba"},
+                {"char": "发", "pinyin": "fā"},
+                {"char": "芽", "pinyin": "yá"},
+                {"char": "爬", "pinyin": "pá"},
+                {"char": "呀", "pinyin": "ya"},
+                {"char": "久", "pinyin": "jiǔ"},
+                {"char": "回", "pinyin": "huí"},
+                {"char": "全", "pinyin": "quán"},
+                {"char": "变", "pinyin": "biàn"}
+              ]
+            },
+            {
+              "name": "语文园地八",
+              "chars": [
+                {"char": "工", "pinyin": "gōng"},
+                {"char": "厂", "pinyin": "chǎng"},
+                {"char": "医", "pinyin": "yī"},
+                {"char": "院", "pinyin": "yuàn"},
+                {"char": "生", "pinyin": "shēng"}
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "volume": "下册",
+      "units": [
+        {
+          "name": "识字单元一",
+          "lessons": [
+            {
+              "name": "识字1 春夏秋冬",
+              "chars": [
+                {"char": "春", "pinyin": "chūn"},
+                {"char": "风", "pinyin": "fēng"},
+                {"char": "冬", "pinyin": "dōng"},
+                {"char": "雪", "pinyin": "xuě"},
+                {"char": "花", "pinyin": "huā"},
+                {"char": "飞", "pinyin": "fēi"},
+                {"char": "入", "pinyin": "rù"},
+                {"char": "霜", "pinyin": "shuāng"},
+                {"char": "吹", "pinyin": "chuī"},
+                {"char": "落", "pinyin": "luò"},
+                {"char": "降", "pinyin": "jiàng"},
+                {"char": "飘", "pinyin": "piāo"},
+                {"char": "游", "pinyin": "yóu"},
+                {"char": "池", "pinyin": "chí"}
+              ]
+            },
+            {
+              "name": "识字2 姓氏歌",
+              "chars": [
+                {"char": "姓", "pinyin": "xìng"},
+                {"char": "什", "pinyin": "shén"},
+                {"char": "么", "pinyin": "me"},
+                {"char": "双", "pinyin": "shuāng"},
+                {"char": "国", "pinyin": "guó"},
+                {"char": "王", "pinyin": "wáng"},
+                {"char": "方", "pinyin": "fāng"},
+                {"char": "氏", "pinyin": "shì"},
+                {"char": "李", "pinyin": "lǐ"},
+                {"char": "张", "pinyin": "zhāng"},
+                {"char": "古", "pinyin": "gǔ"},
+                {"char": "吴", "pinyin": "wú"},
+                {"char": "赵", "pinyin": "zhào"},
+                {"char": "钱", "pinyin": "qián"},
+                {"char": "孙", "pinyin": "sūn"},
+                {"char": "周", "pinyin": "zhōu"},
+                {"char": "官", "pinyin": "guān"}
+              ]
+            },
+            {
+              "name": "识字3 小青蛙",
+              "chars": [
+                {"char": "青", "pinyin": "qīng"},
+                {"char": "清", "pinyin": "qīng"},
+                {"char": "气", "pinyin": "qì"},
+                {"char": "晴", "pinyin": "qíng"},
+                {"char": "情", "pinyin": "qíng"},
+                {"char": "请", "pinyin": "qǐng"},
+                {"char": "生", "pinyin": "shēng"},
+                {"char": "眼", "pinyin": "yǎn"},
+                {"char": "睛", "pinyin": "jīng"},
+                {"char": "保", "pinyin": "bǎo"},
+                {"char": "护", "pinyin": "hù"},
+                {"char": "害", "pinyin": "hài"},
+                {"char": "事", "pinyin": "shì"},
+                {"char": "让", "pinyin": "ràng"},
+                {"char": "病", "pinyin": "bìng"}
+              ]
+            },
+            {
+              "name": "识字4 猜字谜",
+              "chars": [
+                {"char": "字", "pinyin": "zì"},
+                {"char": "左", "pinyin": "zuǒ"},
+                {"char": "右", "pinyin": "yòu"},
+                {"char": "红", "pinyin": "hóng"},
+                {"char": "时", "pinyin": "shí"},
+                {"char": "动", "pinyin": "dòng"},
+                {"char": "万", "pinyin": "wàn"},
+                {"char": "相", "pinyin": "xiāng"},
+                {"char": "遇", "pinyin": "yù"},
+                {"char": "喜", "pinyin": "xǐ"},
+                {"char": "怕", "pinyin": "pà"},
+                {"char": "言", "pinyin": "yán"},
+                {"char": "互", "pinyin": "hù"},
+                {"char": "令", "pinyin": "lìng"},
+                {"char": "纯", "pinyin": "chún"},
+                {"char": "净", "pinyin": "jìng"}
+              ]
+            },
+            {
+              "name": "语文园地一",
+              "chars": [
+                {"char": "阴", "pinyin": "yīn"},
+                {"char": "雷", "pinyin": "léi"},
+                {"char": "电", "pinyin": "diàn"},
+                {"char": "阵", "pinyin": "zhèn"},
+                {"char": "冰", "pinyin": "bīng"},
+                {"char": "冻", "pinyin": "dòng"},
+                {"char": "夹", "pinyin": "jiā"}
+              ]
+            }
+          ]
+        },
+        {
+          "name": "第一/二单元 课文",
+          "lessons": [
+            {
+              "name": "1 吃水不忘挖井人",
+              "chars": [
+                {"char": "吃", "pinyin": "chī"},
+                {"char": "叫", "pinyin": "jiào"},
+                {"char": "主", "pinyin": "zhǔ"},
+                {"char": "江", "pinyin": "jiāng"},
+                {"char": "住", "pinyin": "zhù"},
+                {"char": "没", "pinyin": "méi"},
+                {"char": "以", "pinyin": "yǐ"},
+                {"char": "忘", "pinyin": "wàng"},
+                {"char": "井", "pinyin": "jǐng"},
+                {"char": "村", "pinyin": "cūn"},
+                {"char": "毛", "pinyin": "máo"},
+                {"char": "席", "pinyin": "xí"},
+                {"char": "乡", "pinyin": "xiāng"},
+                {"char": "战", "pinyin": "zhàn"},
+                {"char": "士", "pinyin": "shì"},
+                {"char": "面", "pinyin": "miàn"}
+              ]
+            },
+            {
+              "name": "2 我多想去看看",
+              "chars": [
+                {"char": "会", "pinyin": "huì"},
+                {"char": "走", "pinyin": "zǒu"},
+                {"char": "北", "pinyin": "běi"},
+                {"char": "京", "pinyin": "jīng"},
+                {"char": "门", "pinyin": "mén"},
+                {"char": "广", "pinyin": "guǎng"},
+                {"char": "想", "pinyin": "xiǎng"},
+                {"char": "告", "pinyin": "gào"},
+                {"char": "诉", "pinyin": "sù"},
+                {"char": "路", "pinyin": "lù"},
+                {"char": "安", "pinyin": "ān"},
+                {"char": "非", "pinyin": "fēi"},
+                {"char": "常", "pinyin": "cháng"},
+                {"char": "壮", "pinyin": "zhuàng"},
+                {"char": "观", "pinyin": "guān"}
+              ]
+            },
+            {
+              "name": "3 一个接一个",
+              "chars": [
+                {"char": "过", "pinyin": "guò"},
+                {"char": "各", "pinyin": "gè"},
+                {"char": "样", "pinyin": "yàng"},
+                {"char": "伴", "pinyin": "bàn"},
+                {"char": "这", "pinyin": "zhè"},
+                {"char": "种", "pinyin": "zhǒng"},
+                {"char": "种", "pinyin": "zhòng"},
+                {"char": "接", "pinyin": "jiē"},
+                {"char": "觉", "pinyin": "jué"},
+                {"char": "再", "pinyin": "zài"},
+                {"char": "做", "pinyin": "zuò"},
+                {"char": "梦", "pinyin": "mèng"},
+                {"char": "伙", "pinyin": "huǒ"},
+                {"char": "却", "pinyin": "què"},
+                {"char": "趣", "pinyin": "qù"}
+              ]
+            },
+            {
+              "name": "4 四个太阳",
+              "chars": [
+                {"char": "太", "pinyin": "tài"},
+                {"char": "阳", "pinyin": "yáng"},
+                {"char": "校", "pinyin": "xiào"},
+                {"char": "金", "pinyin": "jīn"},
+                {"char": "秋", "pinyin": "qiū"},
+                {"char": "因", "pinyin": "yīn"},
+                {"char": "为", "pinyin": "wèi"},
+                {"char": "道", "pinyin": "dào"},
+                {"char": "送", "pinyin": "sòng"},
+                {"char": "忙", "pinyin": "máng"},
+                {"char": "尝", "pinyin": "cháng"},
+                {"char": "香", "pinyin": "xiāng"},
+                {"char": "甜", "pinyin": "tián"},
+                {"char": "温", "pinyin": "wēn"},
+                {"char": "暖", "pinyin": "nuǎn"},
+                {"char": "该", "pinyin": "gāi"},
+                {"char": "颜", "pinyin": "yán"}
+              ]
+            },
+            {
+              "name": "语文园地二",
+              "chars": [
+                {"char": "辆", "pinyin": "liàng"},
+                {"char": "匹", "pinyin": "pǐ"},
+                {"char": "册", "pinyin": "cè"},
+                {"char": "支", "pinyin": "zhī"},
+                {"char": "铅", "pinyin": "qiān"},
+                {"char": "棵", "pinyin": "kē"},
+                {"char": "架", "pinyin": "jià"}
+              ]
+            }
+          ]
+        },
+        {
+          "name": "第三/四单元 课文",
+          "lessons": [
+            {
+              "name": "5 静夜思",
+              "chars": [
+                {"char": "思", "pinyin": "sī"},
+                {"char": "床", "pinyin": "chuáng"},
+                {"char": "前", "pinyin": "qián"},
+                {"char": "光", "pinyin": "guāng"},
+                {"char": "低", "pinyin": "dī"},
+                {"char": "故", "pinyin": "gù"},
+                {"char": "乡", "pinyin": "xiāng"}
+              ]
+            },
+            {
+              "name": "6 夜色",
+              "chars": [
+                {"char": "胆", "pinyin": "dǎn"},
+                {"char": "敢", "pinyin": "gǎn"},
+                {"char": "外", "pinyin": "wài"},
+                {"char": "往", "pinyin": "wǎng"},
+                {"char": "勇", "pinyin": "yǒng"},
+                {"char": "窗", "pinyin": "chuāng"},
+                {"char": "乱", "pinyin": "luàn"},
+                {"char": "偏", "pinyin": "piān"},
+                {"char": "散", "pinyin": "sàn"},
+                {"char": "原", "pinyin": "yuán"},
+                {"char": "像", "pinyin": "xiàng"},
+                {"char": "微", "pinyin": "wēi"}
+              ]
+            },
+            {
+              "name": "7 端午粽",
+              "chars": [
+                {"char": "端", "pinyin": "duān"},
+                {"char": "粽", "pinyin": "zòng"},
+                {"char": "节", "pinyin": "jié"},
+                {"char": "总", "pinyin": "zǒng"},
+                {"char": "米", "pinyin": "mǐ"},
+                {"char": "间", "pinyin": "jiān"},
+                {"char": "分", "pinyin": "fēn"},
+                {"char": "豆", "pinyin": "dòu"},
+                {"char": "肉", "pinyin": "ròu"},
+                {"char": "带", "pinyin": "dài"},
+                {"char": "知", "pinyin": "zhī"},
+                {"char": "据", "pinyin": "jù"},
+                {"char": "念", "pinyin": "niàn"}
+              ]
+            },
+            {
+              "name": "8 彩虹",
+              "chars": [
+                {"char": "虹", "pinyin": "hóng"},
+                {"char": "座", "pinyin": "zuò"},
+                {"char": "提", "pinyin": "tí"},
+                {"char": "浇", "pinyin": "jiāo"},
+                {"char": "洒", "pinyin": "sǎ"},
+                {"char": "挑", "pinyin": "tiāo"},
+                {"char": "兴", "pinyin": "xìng"},
+                {"char": "拿", "pinyin": "ná"},
+                {"char": "镜", "pinyin": "jìng"},
+                {"char": "照", "pinyin": "zhào"},
+                {"char": "千", "pinyin": "qiān"},
+                {"char": "裙", "pinyin": "qún"}
+              ]
+            },
+            {
+              "name": "语文园地四",
+              "chars": [
+                {"char": "眉", "pinyin": "méi"},
+                {"char": "鼻", "pinyin": "bí"},
+                {"char": "嘴", "pinyin": "zuǐ"},
+                {"char": "脖", "pinyin": "bó"},
+                {"char": "臂", "pinyin": "bì"},
+                {"char": "肚", "pinyin": "dù"},
+                {"char": "腿", "pinyin": "tuǐ"},
+                {"char": "脚", "pinyin": "jiǎo"}
+              ]
+            }
+          ]
+        },
+        {
+          "name": "识字单元二",
+          "lessons": [
+            {
+              "name": "识字5 动物儿歌",
+              "chars": [
+                {"char": "蜻", "pinyin": "qīng"},
+                {"char": "蜓", "pinyin": "tíng"},
+                {"char": "迷", "pinyin": "mí"},
+                {"char": "藏", "pinyin": "cáng"},
+                {"char": "造", "pinyin": "zào"},
+                {"char": "蚂", "pinyin": "mǎ"},
+                {"char": "蚁", "pinyin": "yǐ"},
+                {"char": "食", "pinyin": "shí"},
+                {"char": "粮", "pinyin": "liáng"},
+                {"char": "蜘", "pinyin": "zhī"},
+                {"char": "蛛", "pinyin": "zhū"},
+                {"char": "网", "pinyin": "wǎng"}
+              ]
+            },
+            {
+              "name": "识字6 古今对",
+              "chars": [
+                {"char": "圆", "pinyin": "yuán"},
+                {"char": "严", "pinyin": "yán"},
+                {"char": "寒", "pinyin": "hán"},
+                {"char": "酷", "pinyin": "kù"},
+                {"char": "暑", "pinyin": "shǔ"},
+                {"char": "凉", "pinyin": "liáng"},
+                {"char": "晨", "pinyin": "chén"},
+                {"char": "细", "pinyin": "xì"},
+                {"char": "朝", "pinyin": "zhāo"},
+                {"char": "霞", "pinyin": "xiá"},
+                {"char": "夕", "pinyin": "xī"},
+                {"char": "杨", "pinyin": "yáng"}
+              ]
+            },
+            {
+              "name": "识字7 操场上",
+              "chars": [
+                {"char": "操", "pinyin": "cāo"},
+                {"char": "场", "pinyin": "chǎng"},
+                {"char": "拔", "pinyin": "bá"},
+                {"char": "拍", "pinyin": "pāi"},
+                {"char": "跑", "pinyin": "pǎo"},
+                {"char": "踢", "pinyin": "tī"},
+                {"char": "铃", "pinyin": "líng"},
+                {"char": "热", "pinyin": "rè"},
+                {"char": "闹", "pinyin": "nào"},
+                {"char": "锻", "pinyin": "duàn"},
+                {"char": "炼", "pinyin": "liàn"},
+                {"char": "体", "pinyin": "tǐ"}
+              ]
+            },
+            {
+              "name": "识字8 人之初",
+              "chars": [
+                {"char": "之", "pinyin": "zhī"},
+                {"char": "相", "pinyin": "xiāng"},
+                {"char": "近", "pinyin": "jìn"},
+                {"char": "习", "pinyin": "xí"},
+                {"char": "远", "pinyin": "yuǎn"},
+                {"char": "玉", "pinyin": "yù"},
+                {"char": "义", "pinyin": "yì"}
+              ]
+            }
+          ]
+        },
+        {
+          "name": "第五/六/七/八单元 课文",
+          "lessons": [
+            {
+              "name": "12 古诗二首",
+              "chars": [
+                {"char": "首", "pinyin": "shǒu"},
+                {"char": "采", "pinyin": "cǎi"},
+                {"char": "无", "pinyin": "wú"},
+                {"char": "树", "pinyin": "shù"},
+                {"char": "爱", "pinyin": "ài"},
+                {"char": "尖", "pinyin": "jiān"},
+                {"char": "角", "pinyin": "jiǎo"}
+              ]
+            },
+            {
+              "name": "13 荷叶圆圆",
+              "chars": [
+                {"char": "亮", "pinyin": "liàng"},
+                {"char": "机", "pinyin": "jī"},
+                {"char": "台", "pinyin": "tái"},
+                {"char": "放", "pinyin": "fàng"},
+                {"char": "鱼", "pinyin": "yú"},
+                {"char": "朵", "pinyin": "duǒ"},
+                {"char": "美", "pinyin": "měi"}
+              ]
+            },
+            {
+              "name": "14 要下雨了",
+              "chars": [
+                {"char": "直", "pinyin": "zhí"},
+                {"char": "呀", "pinyin": "ya"},
+                {"char": "边", "pinyin": "biān"},
+                {"char": "呢", "pinyin": "ne"},
+                {"char": "吗", "pinyin": "ma"},
+                {"char": "吧", "pinyin": "ba"},
+                {"char": "加", "pinyin": "jiā"}
+              ]
+            },
+            {
+              "name": "15 文具的家",
+              "chars": [
+                {"char": "文", "pinyin": "wén"},
+                {"char": "次", "pinyin": "cì"},
+                {"char": "找", "pinyin": "zhǎo"},
+                {"char": "平", "pinyin": "píng"},
+                {"char": "办", "pinyin": "bàn"},
+                {"char": "让", "pinyin": "ràng"},
+                {"char": "包", "pinyin": "bāo"}
+              ]
+            },
+            {
+              "name": "16 一分钟",
+              "chars": [
+                {"char": "钟", "pinyin": "zhōng"},
+                {"char": "元", "pinyin": "yuán"},
+                {"char": "洗", "pinyin": "xǐ"},
+                {"char": "共", "pinyin": "gòng"},
+                {"char": "已", "pinyin": "yǐ"},
+                {"char": "经", "pinyin": "jīng"},
+                {"char": "坐", "pinyin": "zuò"}
+              ]
+            },
+            {
+              "name": "17 动物王国开大会",
+              "chars": [
+                {"char": "要", "pinyin": "yào"},
+                {"char": "连", "pinyin": "lián"},
+                {"char": "百", "pinyin": "bǎi"},
+                {"char": "还", "pinyin": "hái"},
+                {"char": "舌", "pinyin": "shé"},
+                {"char": "点", "pinyin": "diǎn"}
+              ]
+            },
+            {
+              "name": "18 小猴子下山",
+              "chars": [
+                {"char": "块", "pinyin": "kuài"},
+                {"char": "非", "pinyin": "fēi"},
+                {"char": "常", "pinyin": "cháng"},
+                {"char": "往", "pinyin": "wǎng"},
+                {"char": "瓜", "pinyin": "guā"},
+                {"char": "进", "pinyin": "jìn"},
+                {"char": "空", "pinyin": "kōng"}
+              ]
+            },
+            {
+              "name": "19 棉花姑娘",
+              "chars": [
+                {"char": "病", "pinyin": "bìng"},
+                {"char": "医", "pinyin": "yī"},
+                {"char": "别", "pinyin": "bié"},
+                {"char": "干", "pinyin": "gàn"},
+                {"char": "奇", "pinyin": "qí"},
+                {"char": "七", "pinyin": "qī"},
+                {"char": "星", "pinyin": "xīng"}
+              ]
+            },
+            {
+              "name": "20 咕咚",
+              "chars": [
+                {"char": "吓", "pinyin": "xià"},
+                {"char": "怕", "pinyin": "pà"},
+                {"char": "跟", "pinyin": "gēn"},
+                {"char": "家", "pinyin": "jiā"},
+                {"char": "羊", "pinyin": "yáng"},
+                {"char": "象", "pinyin": "xiàng"},
+                {"char": "都", "pinyin": "dōu"}
+              ]
+            },
+            {
+              "name": "21 小壁虎借尾巴",
+              "chars": [
+                {"char": "捉", "pinyin": "zhuō"},
+                {"char": "条", "pinyin": "tiáo"},
+                {"char": "爬", "pinyin": "pá"},
+                {"char": "姐", "pinyin": "jiě"},
+                {"char": "您", "pinyin": "nín"},
+                {"char": "草", "pinyin": "cǎo"},
+                {"char": "房", "pinyin": "fáng"}
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
